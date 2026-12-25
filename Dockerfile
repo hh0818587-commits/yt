@@ -11,7 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 
 WORKDIR /app
 
-COPY package.json ./
+COPY package.json /app/
 RUN npm install --omit=dev --no-audit --no-fund
 
 COPY . .
